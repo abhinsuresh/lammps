@@ -1,2 +1,2 @@
-#define LAMMPS_VERSION "13 Nov 2026"
-#define LAMMPS_UPDATE "Development"
+#define LAMMPS_VERSION "27 Dec 2024"
+#define LAMMPS_UPDATE "Development @ 4a3bfb5"
